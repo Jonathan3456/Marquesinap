@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Portada | Tecnología de la Información II | Texcoco</title>
+    <!-- Enlace al CSS externo -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Preconexión para fuentes opcionales (mejora rendimiento) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="portada-container">
+        <!-- Tarjeta principal que contiene toda la información -->
+        <div class="portada-card">
+            <!-- Cabecera con datos institucionales -->
+            <div class="top-info">
+                <div class="campus">CAMPUS: TEXCOCO</div>
+                <div class="materia">MATERIA: TECNOLOGIA DE LA INFORMACION II</div>
+            </div>
+
+            <!-- Imagen central (estilo ilustrativo / institucional) -->
+            <div class="imagen-central">
+                <img src="https://placehold.co/700x400/2c3e50/ffffff?text=TECNOLOGÍA+DE+LA+INFORMACIÓN+II&font=montserrat" 
+                     alt="Imagen representativa Tecnología de la Información II"
+                     class="img-responsive"
+                     id="mainImage">
+                <!-- Nota: se puede reemplazar la URL por cualquier imagen deseada manteniendo estilo -->
+            </div>
+
+            <!-- Información de maestro y alumno -->
+            <div class="info-panel">
+                <div class="info-item teacher">
+                    <span class="label">DOCENTE:</span>
+                    <span class="value">FELIX JONATHAN GASPARIANO REYES</span>
+                </div>
+                <div class="info-item student">
+                    <span class="label">ALUMNO:</span>
+                    <span class="value">FELIX JONATHAN</span>
+                </div>
+            </div>
+
+            <!-- MARQUESINA (efecto desplazamiento horizontal moderno sin tag <marquee> obsoleto, usando CSS+JS animado) -->
+            <div class="marquesina-wrapper">
+                <div class="marquesina-contenido" id="marquesinaTexto">
+                    <span class="mensaje-movil">✨ BIENVENIDOS AL MÓDULO DE TECNOLOGÍAS DE LA INFORMACIÓN II ✨ | CAMPUS TEXCOCO | DOCENTE: FELIX JONATHAN GASPARIANO REYES | ALUMNO: FELIX JONATHAN | DESARROLLO WEB FRONT-END | HTML5, CSS3, JS | ¡INNOVACIÓN Y APRENDIZAJE! 🚀</span>
+                </div>
+            </div>
+
+            <!-- Pequeño pie de página o fecha dinámica (opcional) -->
+            <div class="footer-date">
+                <span id="fechaActual"></span> | Portada Académica
+            </div>
+        </div>
+    </div>
+
+    <!-- Enlace al archivo JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
