@@ -1,0 +1,235 @@
+/* -----------------------------------
+   RESET Y ESTILOS GLOBALES
+------------------------------------ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #0b2b3b 0%, #1a4a6f 100%);
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    margin: 0;
+}
+
+/* Contenedor principal */
+.portada-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* Tarjeta principal - estilo premium */
+.portada-card {
+    background: rgba(255, 255, 255, 0.97);
+    border-radius: 2rem;
+    box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.4), 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    backdrop-filter: blur(0px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portada-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 30px 50px -15px rgba(0, 0, 0, 0.5);
+}
+
+/* Cabecera con datos Campus y Materia */
+.top-info {
+    background: #0f2c39;
+    padding: 1.2rem 2rem;
+    text-align: center;
+    border-bottom: 4px solid #ffb347;
+}
+
+.campus {
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #f9f3e2;
+    text-transform: uppercase;
+    margin-bottom: 0.3rem;
+}
+
+.materia {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #ffddb0;
+    letter-spacing: 0.5px;
+    word-break: break-word;
+}
+
+/* Imagen central - elegante y responsiva */
+.imagen-central {
+    padding: 2rem 2rem 1rem 2rem;
+    background: #fef9f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #e9e2d4;
+}
+
+.img-responsive {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 1.5rem;
+    box-shadow: 0 12px 25px -8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.4s ease;
+    display: block;
+    object-fit: cover;
+    background: #2c3e50;
+}
+
+.img-responsive:hover {
+    transform: scale(1.01);
+}
+
+/* Panel de información: Docente + Alumno */
+.info-panel {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    background: #ffffff;
+    padding: 1.5rem 2rem;
+    border-bottom: 1px solid #ece3d8;
+}
+
+.info-item {
+    flex: 1;
+    background: #f8f5f0;
+    padding: 0.9rem 1.2rem;
+    border-radius: 1.2rem;
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
+    transition: all 0.2s;
+}
+
+.info-item:hover {
+    background: #fff7ed;
+    transform: translateX(4px);
+}
+
+.label {
+    font-weight: 700;
+    color: #b45309;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: #ffedd5;
+    padding: 0.2rem 0.7rem;
+    border-radius: 30px;
+}
+
+.value {
+    font-weight: 600;
+    color: #1e2a36;
+    font-size: 1rem;
+    word-break: break-word;
+}
+
+/* MARQUESINA MODERNA (sin <marquee> obsoleto, animación fluida con CSS y JS) */
+.marquesina-wrapper {
+    background: #1e2f3a;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    padding: 0.9rem 0;
+    border-top: 1px solid #ffb347;
+    border-bottom: 1px solid #ffb347;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2), 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.marquesina-contenido {
+    display: inline-block;
+    white-space: nowrap;
+    animation: scrollMarquee 22s linear infinite;
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    color: #FFE6C7;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    font-family: 'Inter', monospace;
+    padding-left: 1rem;
+}
+
+.mensaje-movil {
+    display: inline-block;
+    background: transparent;
+    padding-right: 2rem;
+}
+
+/* Keyframes para movimiento continuo */
+@keyframes scrollMarquee {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-48%);
+    }
+}
+
+/* Para pantallas táctiles pequeñas: ajustamos velocidad y white-space */
+@media (max-width: 768px) {
+    .marquesina-contenido {
+        animation: scrollMarquee 18s linear infinite;
+        font-size: 0.9rem;
+    }
+    .info-panel {
+        flex-direction: column;
+    }
+    .top-info {
+        padding: 1rem;
+    }
+    .campus {
+        font-size: 1.1rem;
+    }
+    .imagen-central {
+        padding: 1rem;
+    }
+    .portada-container {
+        padding: 0rem;
+    }
+    body {
+        padding: 1rem;
+    }
+}
+
+/* Para duplicar efecto si el contenido es muy largo y se desea continuo, la animación funciona con un solo span.
+   Se asegura que el contenido se repita visualmente mediante JS (duplicación opcional)
+   pero con translateX(-48%) basta cuando el texto sobrepasa el ancho. Mejoramos con JS extra para clonar si es necesario.
+   En este CSS mantenemos la base */
+   
+.footer-date {
+    background: #f5eee6;
+    padding: 0.8rem 1.5rem;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #6f4f2e;
+    font-weight: 500;
+    border-top: 1px solid #e2d5c4;
+    letter-spacing: 0.5px;
+}
+
+/* Animación fadeInUp */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
